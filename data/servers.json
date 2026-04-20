@@ -1,0 +1,59 @@
+{
+  "4d9e9261-bfa3-4cf9-b074-6c447311b718": {
+    "id": "4d9e9261-bfa3-4cf9-b074-6c447311b718",
+    "name": "aaa",
+    "description": "aaa",
+    "color": "#2dd4bf",
+    "public": true,
+    "icon": null,
+    "banner": null,
+    "ownerId": "a3ab425b-6898-4b5a-859e-79e0da147922",
+    "inviteCode": "U3OI6Q",
+    "members": [
+      {
+        "userId": "a3ab425b-6898-4b5a-859e-79e0da147922",
+        "joinedAt": 1776639876803,
+        "roles": []
+      }
+    ],
+    "roles": [],
+    "categories": [
+      {
+        "id": "4b9e599e-2916-48a8-9993-bbba15b8574c",
+        "name": "CANAIS",
+        "position": 0
+      }
+    ],
+    "channels": [
+      {
+        "id": "0a67b04f-2b10-48c9-b799-740e89d7d60f",
+        "name": "geral",
+        "topic": "Canal principal",
+        "categoryId": "4b9e599e-2916-48a8-9993-bbba15b8574c",
+        "type": "text",
+        "position": 0
+      },
+      {
+        "id": "b532fe6d-59c7-4f86-8b21-1bffb60bb1fc",
+        "name": "apresentações",
+        "topic": "Fale sobre você!",
+        "categoryId": "4b9e599e-2916-48a8-9993-bbba15b8574c",
+        "type": "text",
+        "position": 1,
+        "settings": {
+          "slowMode": 0,
+          "nsfw": true
+        }
+      },
+      {
+        "id": "8b2acd82-8cef-4b00-8dd6-d824165533cf",
+        "name": "off-topic",
+        "topic": "Fora do assunto",
+        "categoryId": "4b9e599e-2916-48a8-9993-bbba15b8574c",
+        "type": "text",
+        "position": 2
+      }
+    ],
+    "createdAt": 1776639876803
+  }
+}

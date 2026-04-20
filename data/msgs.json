@@ -1,0 +1,100 @@
+{
+  "4d9e9261-bfa3-4cf9-b074-6c447311b718_0a67b04f-2b10-48c9-b799-740e89d7d60f": [
+    {
+      "id": "b21dfd82-e79b-45b0-8759-24da014528de",
+      "authorId": "a3ab425b-6898-4b5a-859e-79e0da147922",
+      "content": "aa",
+      "ts": 1776640225408,
+      "authorName": "Reis",
+      "authorColor": "#f5a623",
+      "authorAvatar": null
+    },
+    {
+      "id": "ff8c377a-471e-4c3f-84b6-19b86325137e",
+      "authorId": "a3ab425b-6898-4b5a-859e-79e0da147922",
+      "content": "aa",
+      "ts": 1776640228762,
+      "authorName": "Reis",
+      "authorColor": "#f5a623",
+      "authorAvatar": null
+    },
+    {
+      "id": "b5f51948-bf72-423d-ac45-685b56d63c79",
+      "authorId": "a3ab425b-6898-4b5a-859e-79e0da147922",
+      "content": "a",
+      "ts": 1776642111707,
+      "authorName": "Reis",
+      "authorColor": "#f5a623",
+      "authorAvatar": null
+    },
+    {
+      "id": "0a79c713-e38d-4119-883c-4c63cb37f2a5",
+      "authorId": "a3ab425b-6898-4b5a-859e-79e0da147922",
+      "content": "a",
+      "ts": 1776642423859,
+      "authorName": "Reis",
+      "authorColor": "#f5a623",
+      "authorAvatar": null
+    },
+    {
+      "id": "0933f9b7-136c-4c19-9afd-0739b924396e",
+      "authorId": "a3ab425b-6898-4b5a-859e-79e0da147922",
+      "content": "a",
+      "ts": 1776642428783,
+      "authorName": "Reis",
+      "authorColor": "#f5a623",
+      "authorAvatar": null
+    },
+    {
+      "id": "2a48edfb-74e8-4835-acca-99934ead53b8",
+      "authorId": "a3ab425b-6898-4b5a-859e-79e0da147922",
+      "content": "a",
+      "ts": 1776642430085,
+      "authorName": "Reis",
+      "authorColor": "#f5a623",
+      "authorAvatar": null
+    },
+    {
+      "id": "c1f69cfe-b941-4de5-a622-f3701833bb7f",
+      "authorId": "a3ab425b-6898-4b5a-859e-79e0da147922",
+      "content": "aaa",
+      "ts": 1776642440347,
+      "authorName": "Reis",
+      "authorColor": "#f5a623",
+      "authorAvatar": null
+    },
+    {
+      "id": "ddf750b3-c636-45a2-8709-39e138916eec",
+      "authorId": "a3ab425b-6898-4b5a-859e-79e0da147922",
+      "content": "aa",
+      "ts": 1776642445731,
+      "authorName": "Reis",
+      "authorColor": "#f5a623",
+      "authorAvatar": null
+    },
+    {
+      "id": "3d222a9d-c84c-4df9-bd55-9d37fd21f39b",
+      "authorId": "a3ab425b-6898-4b5a-859e-79e0da147922",
+      "content": "",
+      "attachment": {
+        "url": "/uploads/messages/731e1475-1526-4b7f-9a5b-efedb0b7dbea.png",
+        "originalName": "Captura de tela 2026-04-19 184237.png",
+        "size": 27473,
+        "type": "image"
+      },
+      "ts": 1776642456533,
+      "authorName": "Reis",
+      "authorColor": "#f5a623",
+      "authorAvatar": null
+    },
+    {
+      "id": "4754d5cd-94c9-4f79-8c8f-c1acc3473c4a",
+      "authorId": "a3ab425b-6898-4b5a-859e-79e0da147922",
+      "content": "a",
+      "ts": 1776642467652,
+      "authorName": "Reis",
+      "authorColor": "#f5a623",
+      "authorAvatar": null
+    }
+  ]
+}

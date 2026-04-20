@@ -1,0 +1,36 @@
+{
+  "a3ab425b-6898-4b5a-859e-79e0da147922": {
+    "id": "a3ab425b-6898-4b5a-859e-79e0da147922",
+    "displayName": "Reis",
+    "username": "reiszxzz_",
+    "email": "eumiguelreis@gmail.com",
+    "password": "$2a$10$C9viKIwsMgtNzVdcrhju6O99M7vdP8TjGj.AbBWrxsibjiJl0qXCC",
+    "color": "#f5a623",
+    "bio": "",
+    "avatar": null,
+    "banner": null,
+    "createdAt": 1776639866275,
+    "privacy": {
+      "showEmail": false,
+      "showServers": true,
+      "allowDM": true,
+      "showOnline": true
+    },
+    "prefs": {
+      "theme": "dark",
+      "compact": false,
+      "animations": true
+    },
+    "notif": {
+      "mentions": true,
+      "messages": true,
+      "serverUpdates": false,
+      "emails": false
+    },
+    "status": "online",
+    "badges": [
+      "developer",
+      "verified"
+    ]
+  }
+}
